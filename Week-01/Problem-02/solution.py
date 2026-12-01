@@ -1,7 +1,9 @@
-n = int(input())
+﻿n = int(input())
 chera = []
+
 for _ in range(n):
     ans = input().split()
+
     if ans[0] == "insert":
         chera.insert(int(ans[1]), int(ans[2]))
     elif ans[0] == "print":
